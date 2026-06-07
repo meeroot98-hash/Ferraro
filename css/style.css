@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+
+
+.navBar {
+
+ background: #321F57;
+ display: flex;
+ align-items: center;
+ justify-items: center;
+ justify-content: space-around;
+
+}
+#logo{
+
+    font-size: 35px;
+    font-style: italic;
+    text-align: center;
+
+}
+#links{
+    text-align: center;
+    
+}
+
