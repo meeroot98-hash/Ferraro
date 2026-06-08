@@ -31,8 +31,7 @@ body{
 
 .conteiner{
     width: 100%;
-    height: 88vh;
-    background: red;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: flex-start;
@@ -43,6 +42,8 @@ body{
     max-width: 400px;
     display: flex;
     justify-content: center;
+    position: relative;
+    
 
 }
 #imagen img{
@@ -51,3 +52,33 @@ body{
     display: block;
     
 }
+#anuncio{
+    position: absolute;
+    top: 25px;
+    color:#321F57;
+    text-align: center;
+    width: 100%;
+}
+#anuncio p{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0px;
+}
+#caracteristicas p{
+    display: block;
+    font-size: 11px;
+
+}
+
+#caracteristicas {
+
+    background: white;
+    color: #321F57;
+    width: 100%;
+    bottom: -1px;
+    position: absolute;
+    text-align: center;
+    box-shadow: 0px 5px 6px rgb(207, 204, 204);
+
+}
+
